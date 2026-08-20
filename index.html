@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Register — InnovateUS</title>
+<meta name="description" content="Register for InnovateUS courses, workshops and coaching programs, and opt in to the weekly newsletter." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#" aria-label="InnovateUS home">
+      <span class="logo-innovate">innovate</span><span class="logo-us">(us)</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary">
+      <span>Ways to Learn</span>
+      <span>Featured Topics</span>
+      <span>News &amp; Perspectives</span>
+      <span>About Us</span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Registration</p>
+      <h1>Register for InnovateUS</h1>
+      <p class="hero-sub">Sign up below to save your seat. Free, at-your-own-pace courses, live workshops and coaching programs on AI and innovation skills for public service professionals.</p>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="form-card">
+      <form id="registration-form" novalidate>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="firstName">First Name <span class="req">*</span></label>
+            <input type="text" id="firstName" name="firstName" autocomplete="given-name" required />
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name <span class="req">*</span></label>
+            <input type="text" id="lastName" name="lastName" autocomplete="family-name" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address <span class="req">*</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="country">Country <span class="req">*</span></label>
+            <select id="country" name="country" required>
+              <option value="">Select a country</option>
+              <option value="United States">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field" id="stateField" style="display:none;">
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" autocomplete="address-level1" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="govOrg">Do you currently work for a government agency or public-sector organization? <span class="req">*</span></label>
+          <select id="govOrg" name="govOrg" required>
+            <option value="">Select an answer</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+
+        <div class="field" id="govLevelField" style="display:none;">
+          <label for="govLevel">What level of government?</label>
+          <select id="govLevel" name="govLevel">
+            <option value="">Select a level</option>
+            <option value="Federal">Federal</option>
+            <option value="State">State</option>
+            <option value="Local">Local</option>
+          </select>
+        </div>
+
+        <fieldset class="field">
+          <legend>Which workshop series are you registering for? <span class="req">*</span></legend>
+          <div class="checkbox-group">
+            <label class="checkbox-option"><input type="checkbox" name="workshopSeries" value="AI Fundamentals for the Public Sector" /> AI Fundamentals for the Public Sector</label>
+            <label class="checkbox-option"><input type="checkbox" name="workshopSeries" value="Data Skills for Government" /> Data Skills for Government</label>
+            <label class="checkbox-option"><input type="checkbox" name="workshopSeries" value="Digital Innovation Coaching" /> Digital Innovation Coaching</label>
+          </div>
+        </fieldset>
+
+        <div class="field checkbox-field">
+          <input type="checkbox" id="newsletterOptIn" name="newsletterOptIn" />
+          <label for="newsletterOptIn" class="checkbox-label">
+            Yes, sign me up for the InnovateUS weekly newsletter with updates on new courses, workshops and coaching programs.
+          </label>
+        </div>
+
+        <button type="submit" id="submit-btn" class="submit-btn">Register</button>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-tagline">Want to be a part of our community of innovators? We'd love to keep in touch.</p>
+    <p class="footer-copy">This is a prototype built for the Burnes Center Web Developer intern take-home assignment. Not affiliated with the official InnovateUS production site.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
